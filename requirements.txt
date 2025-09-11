@@ -1,0 +1,14 @@
+PyPDF2
+alpha_vantage
+beautifulsoup4
+faiss-cpu
+finnhub-python
+numpy
+openai
+pandas
+pdfplumber
+requests
+sentence-transformers
+spacy
+statsmodels
+yfinance
